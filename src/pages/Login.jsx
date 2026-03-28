@@ -106,13 +106,21 @@ const Login = () => {
             <p>보호자 계정으로 로그인하세요</p>
           </div>
 
-          <div className="mt-4 text-center">
+          <div className="mt-4 text-center flex justify-center gap-4">
             <button
               type="button"
               onClick={() => navigate('/privacy-policy')}
               className="text-sm text-blue-600 hover:text-blue-800 underline"
             >
               개인정보처리방침
+            </button>
+            <span className="text-gray-300">|</span>
+            <button
+              type="button"
+              onClick={() => navigate('/account-deletion')}
+              className="text-sm text-blue-600 hover:text-blue-800 underline"
+            >
+              계정삭제
             </button>
           </div>
         </Card>

@@ -5,6 +5,7 @@ import Login from './pages/Login';
 import Dashboard from './pages/Dashboard';
 import Admin from './pages/Admin';
 import PrivacyPolicy from './pages/PrivacyPolicy';
+ import AccountDeletion from './pages/AccountDeletion';
 import { Loading } from './components/common';
 import { queryClient } from './lib/queryClient';
 
@@ -114,6 +115,9 @@ function App() {
 
             {/* Privacy Policy - Accessible to everyone */}
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+
+            {/* Account Deletion - Accessible to everyone */}
+            <Route path="/account-deletion" element={<AccountDeletion />} />
 
             {/* Guardian-only Routes */}
             <Route

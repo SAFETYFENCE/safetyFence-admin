@@ -15,7 +15,7 @@ aws configure
 
 `.env.production` 수정:
 ```bash
-VITE_API_URL=https://api.yourdomain.com
+VITE_API_URL=https://safetyfencecompany.com
 VITE_ADMIN_PHONE=01099999999
 ```
 

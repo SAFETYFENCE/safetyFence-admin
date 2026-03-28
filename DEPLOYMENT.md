@@ -74,7 +74,7 @@ aws s3 ls  # 정상 작동하면 OK
 
 ```bash
 # 백엔드 API URL (실제 배포된 백엔드 주소)
-VITE_API_URL=https://api.yourdomain.com
+VITE_API_URL=https://safetyfencecompany.com
 
 # 관리자 전화번호
 VITE_ADMIN_PHONE=01099999999
